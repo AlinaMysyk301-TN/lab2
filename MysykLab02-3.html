@@ -1,0 +1,47 @@
+<html>
+	<head>
+    <meta charset="utf-8">  
+	<meta name ="Description" charset="Текстова сторінка">
+	<meta name ="Keywords" charset="Сторінка, НТМL">
+	<title>Головна сторінка</title>
+	</head>
+	<body bgcolor="#8000FF">
+	<font color="white" face="arial">
+	<h1 align="center">Про себе</h2>
+	<p align="justify">Мене звати <b>Аліна Мисик</b>, я навчаюся на <i>3 курсі</i> <u>Національного університета "Полтавська політехніка імені Юрія Кондратюка"</u> за спеціальністю <b><em>122 "Комп'ютерні науки"</em></b>.</p>
+	<h1 align="center">Моє хобі</h2>
+	<p align="justify">Я займаюся <i>малюванням</i>.<br> 
+	В роботах використовую кольорові та прості олівці, лінери та акварельні фарби, також рисую на графічному планшеті в програмі <i>Adobe Photoshop</i>. Крім цього, займаюся 3d-моделюванням в програмі <i>Blender 3D.</i></p>
+	<h2>Програмування</h2>
+	<p align="left">
+#include "rozmova.h" <br>
+#include <iostream> <br>
+using namespace std; <br>
+<br>
+void rozmova::Read()<br>
+{<br>
+	cout << "Input time of a call (in minutes)" << endl;<br>
+	cin >> first;<br>
+	cout << endl; <br>
+	cout << "Input the cost of 1 minute of a call" << endl; <br>
+	cin >> second;<br>
+	cout << endl;<br>
+}<br>
+<br>
+void rozmova::Display()<br>
+{<br>
+	cout << "The cost of the call = " << cost << endl; <br>
+}<br>
+<br>
+rozmova rozmova::Cost(rozmova m)<br>
+{<br>
+	rozmova temp;<br>
+	temp.cost = this->first * this->second;<br>
+	return temp;<br>
+}<br>
+</p>
+<p align="right"><em><u>Студентка групи 301-ТН Мисик А.І.</u></em></p>
+<img src="house.jpg">
+</font>
+	</body>
+</html>
